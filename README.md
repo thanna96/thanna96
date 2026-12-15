@@ -1,6 +1,6 @@
 ![Thomas Hanna — Full-stack software engineer](./header.svg)
 
-I build SaaS products with **TypeScript** and **Java**. For my [portfolio](https://thomashanna.me/), I put my projects in a Windows 2000 desktop. Open the Start menu and have a look around.
+I build products. For my [portfolio](https://thomashanna.me/), I put my projects in a Windows 2000 desktop. Open the Start menu and have a look around.
 
 ### Project files
 
